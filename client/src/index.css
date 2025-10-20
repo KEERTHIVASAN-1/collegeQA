@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
