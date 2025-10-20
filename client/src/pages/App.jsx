@@ -4,6 +4,7 @@ import Login from './Login.jsx';
 import Register from './Register.jsx';
 import StudentDashboard from './StudentDashboard.jsx';
 import TeacherDashboard from './TeacherDashboard.jsx';
+import NotFound from './NotFound.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 
 function NavBar() {
@@ -61,6 +62,7 @@ export default function App() {
               </RequireAuth>
             }
           />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
     </div>
